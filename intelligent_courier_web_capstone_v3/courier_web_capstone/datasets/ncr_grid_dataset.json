@@ -1,0 +1,345 @@
+{
+  "name": "Delhi-NCR Logistics Grid (12 Nodes, 20 Parcels, 36 kg)",
+  "num_vertices": 12,
+  "capacity": 36,
+  "depot": 0,
+  "node_coords": {
+    "0": [
+      75,
+      190
+    ],
+    "1": [
+      180,
+      75
+    ],
+    "2": [
+      180,
+      190
+    ],
+    "3": [
+      180,
+      305
+    ],
+    "4": [
+      325,
+      65
+    ],
+    "5": [
+      325,
+      150
+    ],
+    "6": [
+      325,
+      235
+    ],
+    "7": [
+      325,
+      315
+    ],
+    "8": [
+      485,
+      95
+    ],
+    "9": [
+      485,
+      190
+    ],
+    "10": [
+      485,
+      285
+    ],
+    "11": [
+      635,
+      190
+    ]
+  },
+  "edges": [
+    [
+      0,
+      1,
+      5
+    ],
+    [
+      0,
+      2,
+      3
+    ],
+    [
+      0,
+      3,
+      6
+    ],
+    [
+      1,
+      2,
+      2
+    ],
+    [
+      2,
+      3,
+      3
+    ],
+    [
+      1,
+      4,
+      4
+    ],
+    [
+      1,
+      5,
+      5
+    ],
+    [
+      2,
+      5,
+      4
+    ],
+    [
+      2,
+      6,
+      4
+    ],
+    [
+      3,
+      6,
+      5
+    ],
+    [
+      3,
+      7,
+      4
+    ],
+    [
+      4,
+      5,
+      2
+    ],
+    [
+      5,
+      6,
+      2
+    ],
+    [
+      6,
+      7,
+      3
+    ],
+    [
+      4,
+      8,
+      5
+    ],
+    [
+      5,
+      8,
+      4
+    ],
+    [
+      5,
+      9,
+      5
+    ],
+    [
+      6,
+      9,
+      4
+    ],
+    [
+      6,
+      10,
+      5
+    ],
+    [
+      7,
+      10,
+      4
+    ],
+    [
+      8,
+      9,
+      3
+    ],
+    [
+      9,
+      10,
+      3
+    ],
+    [
+      8,
+      11,
+      5
+    ],
+    [
+      9,
+      11,
+      4
+    ],
+    [
+      10,
+      11,
+      5
+    ]
+  ],
+  "parcels": [
+    {
+      "parcel_id": "DEL-301",
+      "destination": 2,
+      "weight": 4,
+      "value": 65,
+      "deadline_hrs": 2,
+      "priority": 1
+    },
+    {
+      "parcel_id": "DEL-302",
+      "destination": 5,
+      "weight": 5,
+      "value": 80,
+      "deadline_hrs": 2,
+      "priority": 1
+    },
+    {
+      "parcel_id": "DEL-303",
+      "destination": 8,
+      "weight": 6,
+      "value": 95,
+      "deadline_hrs": 3,
+      "priority": 1
+    },
+    {
+      "parcel_id": "DEL-304",
+      "destination": 11,
+      "weight": 7,
+      "value": 115,
+      "deadline_hrs": 3,
+      "priority": 1
+    },
+    {
+      "parcel_id": "DEL-305",
+      "destination": 10,
+      "weight": 5,
+      "value": 82,
+      "deadline_hrs": 4,
+      "priority": 1
+    },
+    {
+      "parcel_id": "DEL-306",
+      "destination": 4,
+      "weight": 4,
+      "value": 62,
+      "deadline_hrs": 4,
+      "priority": 1
+    },
+    {
+      "parcel_id": "DEL-307",
+      "destination": 7,
+      "weight": 5,
+      "value": 74,
+      "deadline_hrs": 5,
+      "priority": 1
+    },
+    {
+      "parcel_id": "DEL-308",
+      "destination": 1,
+      "weight": 3,
+      "value": 42,
+      "deadline_hrs": 5,
+      "priority": 2
+    },
+    {
+      "parcel_id": "DEL-309",
+      "destination": 3,
+      "weight": 4,
+      "value": 50,
+      "deadline_hrs": 6,
+      "priority": 2
+    },
+    {
+      "parcel_id": "DEL-310",
+      "destination": 6,
+      "weight": 5,
+      "value": 64,
+      "deadline_hrs": 6,
+      "priority": 2
+    },
+    {
+      "parcel_id": "DEL-311",
+      "destination": 9,
+      "weight": 4,
+      "value": 56,
+      "deadline_hrs": 7,
+      "priority": 2
+    },
+    {
+      "parcel_id": "DEL-312",
+      "destination": 11,
+      "weight": 3,
+      "value": 48,
+      "deadline_hrs": 8,
+      "priority": 2
+    },
+    {
+      "parcel_id": "DEL-313",
+      "destination": 8,
+      "weight": 6,
+      "value": 68,
+      "deadline_hrs": 8,
+      "priority": 2
+    },
+    {
+      "parcel_id": "DEL-314",
+      "destination": 5,
+      "weight": 3,
+      "value": 39,
+      "deadline_hrs": 10,
+      "priority": 2
+    },
+    {
+      "parcel_id": "DEL-315",
+      "destination": 2,
+      "weight": 7,
+      "value": 60,
+      "deadline_hrs": 12,
+      "priority": 3
+    },
+    {
+      "parcel_id": "DEL-316",
+      "destination": 4,
+      "weight": 6,
+      "value": 52,
+      "deadline_hrs": 12,
+      "priority": 3
+    },
+    {
+      "parcel_id": "DEL-317",
+      "destination": 7,
+      "weight": 8,
+      "value": 66,
+      "deadline_hrs": 18,
+      "priority": 3
+    },
+    {
+      "parcel_id": "DEL-318",
+      "destination": 10,
+      "weight": 5,
+      "value": 41,
+      "deadline_hrs": 18,
+      "priority": 3
+    },
+    {
+      "parcel_id": "DEL-319",
+      "destination": 6,
+      "weight": 4,
+      "value": 34,
+      "deadline_hrs": 24,
+      "priority": 3
+    },
+    {
+      "parcel_id": "DEL-320",
+      "destination": 9,
+      "weight": 6,
+      "value": 45,
+      "deadline_hrs": 24,
+      "priority": 3
+    }
+  ]
+}

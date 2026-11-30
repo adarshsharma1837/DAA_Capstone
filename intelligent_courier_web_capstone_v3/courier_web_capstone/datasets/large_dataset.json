@@ -1,0 +1,1025 @@
+{
+  "num_vertices": 30,
+  "capacity": 120,
+  "depot": 0,
+  "edges": [
+    [
+      0,
+      1,
+      7
+    ],
+    [
+      1,
+      2,
+      4
+    ],
+    [
+      1,
+      3,
+      15
+    ],
+    [
+      2,
+      4,
+      11
+    ],
+    [
+      4,
+      5,
+      2
+    ],
+    [
+      5,
+      6,
+      15
+    ],
+    [
+      4,
+      7,
+      6
+    ],
+    [
+      1,
+      8,
+      4
+    ],
+    [
+      4,
+      9,
+      3
+    ],
+    [
+      1,
+      10,
+      13
+    ],
+    [
+      8,
+      11,
+      4
+    ],
+    [
+      4,
+      12,
+      6
+    ],
+    [
+      9,
+      13,
+      5
+    ],
+    [
+      11,
+      14,
+      7
+    ],
+    [
+      3,
+      15,
+      12
+    ],
+    [
+      8,
+      16,
+      10
+    ],
+    [
+      15,
+      17,
+      6
+    ],
+    [
+      1,
+      18,
+      3
+    ],
+    [
+      13,
+      19,
+      15
+    ],
+    [
+      8,
+      20,
+      2
+    ],
+    [
+      0,
+      21,
+      7
+    ],
+    [
+      4,
+      22,
+      12
+    ],
+    [
+      8,
+      23,
+      4
+    ],
+    [
+      23,
+      24,
+      9
+    ],
+    [
+      17,
+      25,
+      13
+    ],
+    [
+      13,
+      26,
+      10
+    ],
+    [
+      0,
+      27,
+      3
+    ],
+    [
+      2,
+      28,
+      13
+    ],
+    [
+      28,
+      29,
+      4
+    ],
+    [
+      17,
+      1,
+      13
+    ],
+    [
+      18,
+      17,
+      6
+    ],
+    [
+      13,
+      4,
+      3
+    ],
+    [
+      9,
+      11,
+      3
+    ],
+    [
+      28,
+      11,
+      8
+    ],
+    [
+      21,
+      7,
+      5
+    ],
+    [
+      11,
+      24,
+      19
+    ],
+    [
+      28,
+      27,
+      15
+    ],
+    [
+      19,
+      23,
+      6
+    ],
+    [
+      7,
+      27,
+      7
+    ],
+    [
+      5,
+      28,
+      15
+    ],
+    [
+      0,
+      5,
+      12
+    ],
+    [
+      25,
+      29,
+      15
+    ],
+    [
+      25,
+      21,
+      9
+    ],
+    [
+      8,
+      5,
+      5
+    ],
+    [
+      12,
+      27,
+      3
+    ],
+    [
+      27,
+      15,
+      9
+    ],
+    [
+      6,
+      26,
+      16
+    ],
+    [
+      26,
+      25,
+      9
+    ],
+    [
+      7,
+      0,
+      8
+    ],
+    [
+      12,
+      10,
+      10
+    ],
+    [
+      27,
+      2,
+      10
+    ],
+    [
+      11,
+      20,
+      18
+    ],
+    [
+      12,
+      21,
+      19
+    ],
+    [
+      10,
+      0,
+      5
+    ],
+    [
+      28,
+      8,
+      7
+    ],
+    [
+      18,
+      8,
+      3
+    ],
+    [
+      3,
+      19,
+      15
+    ],
+    [
+      11,
+      23,
+      12
+    ],
+    [
+      16,
+      3,
+      14
+    ],
+    [
+      28,
+      18,
+      8
+    ],
+    [
+      22,
+      13,
+      2
+    ],
+    [
+      16,
+      29,
+      19
+    ],
+    [
+      21,
+      23,
+      8
+    ],
+    [
+      11,
+      13,
+      4
+    ],
+    [
+      21,
+      29,
+      12
+    ],
+    [
+      19,
+      10,
+      5
+    ],
+    [
+      23,
+      28,
+      11
+    ],
+    [
+      16,
+      9,
+      15
+    ],
+    [
+      22,
+      9,
+      19
+    ],
+    [
+      4,
+      6,
+      15
+    ],
+    [
+      19,
+      18,
+      11
+    ],
+    [
+      12,
+      17,
+      2
+    ],
+    [
+      6,
+      13,
+      20
+    ],
+    [
+      19,
+      20,
+      12
+    ],
+    [
+      14,
+      21,
+      8
+    ]
+  ],
+  "parcels": [
+    {
+      "parcel_id": "PKG-001",
+      "destination": 21,
+      "weight": 3,
+      "value": 18,
+      "deadline_hrs": 24,
+      "priority": 2
+    },
+    {
+      "parcel_id": "PKG-002",
+      "destination": 8,
+      "weight": 5,
+      "value": 32,
+      "deadline_hrs": 24,
+      "priority": 1
+    },
+    {
+      "parcel_id": "PKG-003",
+      "destination": 22,
+      "weight": 10,
+      "value": 26,
+      "deadline_hrs": 12,
+      "priority": 2
+    },
+    {
+      "parcel_id": "PKG-004",
+      "destination": 2,
+      "weight": 2,
+      "value": 26,
+      "deadline_hrs": 4,
+      "priority": 1
+    },
+    {
+      "parcel_id": "PKG-005",
+      "destination": 17,
+      "weight": 11,
+      "value": 18,
+      "deadline_hrs": 12,
+      "priority": 1
+    },
+    {
+      "parcel_id": "PKG-006",
+      "destination": 23,
+      "weight": 12,
+      "value": 84,
+      "deadline_hrs": 8,
+      "priority": 1
+    },
+    {
+      "parcel_id": "PKG-007",
+      "destination": 15,
+      "weight": 11,
+      "value": 50,
+      "deadline_hrs": 2,
+      "priority": 1
+    },
+    {
+      "parcel_id": "PKG-008",
+      "destination": 23,
+      "weight": 8,
+      "value": 58,
+      "deadline_hrs": 6,
+      "priority": 1
+    },
+    {
+      "parcel_id": "PKG-009",
+      "destination": 7,
+      "weight": 7,
+      "value": 28,
+      "deadline_hrs": 2,
+      "priority": 2
+    },
+    {
+      "parcel_id": "PKG-010",
+      "destination": 4,
+      "weight": 7,
+      "value": 59,
+      "deadline_hrs": 12,
+      "priority": 2
+    },
+    {
+      "parcel_id": "PKG-011",
+      "destination": 26,
+      "weight": 2,
+      "value": 73,
+      "deadline_hrs": 12,
+      "priority": 1
+    },
+    {
+      "parcel_id": "PKG-012",
+      "destination": 13,
+      "weight": 3,
+      "value": 85,
+      "deadline_hrs": 6,
+      "priority": 3
+    },
+    {
+      "parcel_id": "PKG-013",
+      "destination": 20,
+      "weight": 7,
+      "value": 88,
+      "deadline_hrs": 4,
+      "priority": 3
+    },
+    {
+      "parcel_id": "PKG-014",
+      "destination": 3,
+      "weight": 2,
+      "value": 99,
+      "deadline_hrs": 4,
+      "priority": 2
+    },
+    {
+      "parcel_id": "PKG-015",
+      "destination": 3,
+      "weight": 5,
+      "value": 27,
+      "deadline_hrs": 8,
+      "priority": 2
+    },
+    {
+      "parcel_id": "PKG-016",
+      "destination": 15,
+      "weight": 12,
+      "value": 61,
+      "deadline_hrs": 4,
+      "priority": 2
+    },
+    {
+      "parcel_id": "PKG-017",
+      "destination": 12,
+      "weight": 5,
+      "value": 100,
+      "deadline_hrs": 6,
+      "priority": 3
+    },
+    {
+      "parcel_id": "PKG-018",
+      "destination": 22,
+      "weight": 12,
+      "value": 24,
+      "deadline_hrs": 12,
+      "priority": 3
+    },
+    {
+      "parcel_id": "PKG-019",
+      "destination": 6,
+      "weight": 10,
+      "value": 46,
+      "deadline_hrs": 4,
+      "priority": 2
+    },
+    {
+      "parcel_id": "PKG-020",
+      "destination": 13,
+      "weight": 6,
+      "value": 96,
+      "deadline_hrs": 24,
+      "priority": 3
+    },
+    {
+      "parcel_id": "PKG-021",
+      "destination": 8,
+      "weight": 12,
+      "value": 56,
+      "deadline_hrs": 2,
+      "priority": 1
+    },
+    {
+      "parcel_id": "PKG-022",
+      "destination": 27,
+      "weight": 2,
+      "value": 55,
+      "deadline_hrs": 8,
+      "priority": 2
+    },
+    {
+      "parcel_id": "PKG-023",
+      "destination": 3,
+      "weight": 5,
+      "value": 87,
+      "deadline_hrs": 24,
+      "priority": 2
+    },
+    {
+      "parcel_id": "PKG-024",
+      "destination": 7,
+      "weight": 12,
+      "value": 78,
+      "deadline_hrs": 8,
+      "priority": 3
+    },
+    {
+      "parcel_id": "PKG-025",
+      "destination": 15,
+      "weight": 4,
+      "value": 48,
+      "deadline_hrs": 4,
+      "priority": 1
+    },
+    {
+      "parcel_id": "PKG-026",
+      "destination": 24,
+      "weight": 10,
+      "value": 83,
+      "deadline_hrs": 6,
+      "priority": 3
+    },
+    {
+      "parcel_id": "PKG-027",
+      "destination": 19,
+      "weight": 8,
+      "value": 89,
+      "deadline_hrs": 8,
+      "priority": 2
+    },
+    {
+      "parcel_id": "PKG-028",
+      "destination": 8,
+      "weight": 4,
+      "value": 80,
+      "deadline_hrs": 8,
+      "priority": 1
+    },
+    {
+      "parcel_id": "PKG-029",
+      "destination": 25,
+      "weight": 2,
+      "value": 29,
+      "deadline_hrs": 4,
+      "priority": 3
+    },
+    {
+      "parcel_id": "PKG-030",
+      "destination": 6,
+      "weight": 12,
+      "value": 69,
+      "deadline_hrs": 12,
+      "priority": 1
+    },
+    {
+      "parcel_id": "PKG-031",
+      "destination": 13,
+      "weight": 8,
+      "value": 91,
+      "deadline_hrs": 8,
+      "priority": 3
+    },
+    {
+      "parcel_id": "PKG-032",
+      "destination": 9,
+      "weight": 10,
+      "value": 16,
+      "deadline_hrs": 24,
+      "priority": 3
+    },
+    {
+      "parcel_id": "PKG-033",
+      "destination": 4,
+      "weight": 12,
+      "value": 83,
+      "deadline_hrs": 6,
+      "priority": 3
+    },
+    {
+      "parcel_id": "PKG-034",
+      "destination": 11,
+      "weight": 3,
+      "value": 52,
+      "deadline_hrs": 8,
+      "priority": 1
+    },
+    {
+      "parcel_id": "PKG-035",
+      "destination": 15,
+      "weight": 2,
+      "value": 48,
+      "deadline_hrs": 12,
+      "priority": 1
+    },
+    {
+      "parcel_id": "PKG-036",
+      "destination": 17,
+      "weight": 3,
+      "value": 95,
+      "deadline_hrs": 6,
+      "priority": 3
+    },
+    {
+      "parcel_id": "PKG-037",
+      "destination": 17,
+      "weight": 11,
+      "value": 40,
+      "deadline_hrs": 4,
+      "priority": 2
+    },
+    {
+      "parcel_id": "PKG-038",
+      "destination": 25,
+      "weight": 4,
+      "value": 84,
+      "deadline_hrs": 12,
+      "priority": 1
+    },
+    {
+      "parcel_id": "PKG-039",
+      "destination": 20,
+      "weight": 7,
+      "value": 77,
+      "deadline_hrs": 2,
+      "priority": 1
+    },
+    {
+      "parcel_id": "PKG-040",
+      "destination": 12,
+      "weight": 6,
+      "value": 45,
+      "deadline_hrs": 2,
+      "priority": 1
+    },
+    {
+      "parcel_id": "PKG-041",
+      "destination": 29,
+      "weight": 11,
+      "value": 25,
+      "deadline_hrs": 2,
+      "priority": 3
+    },
+    {
+      "parcel_id": "PKG-042",
+      "destination": 16,
+      "weight": 3,
+      "value": 83,
+      "deadline_hrs": 4,
+      "priority": 1
+    },
+    {
+      "parcel_id": "PKG-043",
+      "destination": 22,
+      "weight": 9,
+      "value": 85,
+      "deadline_hrs": 4,
+      "priority": 2
+    },
+    {
+      "parcel_id": "PKG-044",
+      "destination": 17,
+      "weight": 11,
+      "value": 69,
+      "deadline_hrs": 4,
+      "priority": 3
+    },
+    {
+      "parcel_id": "PKG-045",
+      "destination": 25,
+      "weight": 5,
+      "value": 54,
+      "deadline_hrs": 8,
+      "priority": 3
+    },
+    {
+      "parcel_id": "PKG-046",
+      "destination": 21,
+      "weight": 7,
+      "value": 71,
+      "deadline_hrs": 12,
+      "priority": 2
+    },
+    {
+      "parcel_id": "PKG-047",
+      "destination": 4,
+      "weight": 5,
+      "value": 43,
+      "deadline_hrs": 2,
+      "priority": 2
+    },
+    {
+      "parcel_id": "PKG-048",
+      "destination": 1,
+      "weight": 11,
+      "value": 85,
+      "deadline_hrs": 4,
+      "priority": 3
+    },
+    {
+      "parcel_id": "PKG-049",
+      "destination": 8,
+      "weight": 2,
+      "value": 24,
+      "deadline_hrs": 24,
+      "priority": 3
+    },
+    {
+      "parcel_id": "PKG-050",
+      "destination": 2,
+      "weight": 5,
+      "value": 23,
+      "deadline_hrs": 2,
+      "priority": 2
+    },
+    {
+      "parcel_id": "PKG-051",
+      "destination": 3,
+      "weight": 10,
+      "value": 45,
+      "deadline_hrs": 6,
+      "priority": 3
+    },
+    {
+      "parcel_id": "PKG-052",
+      "destination": 16,
+      "weight": 5,
+      "value": 84,
+      "deadline_hrs": 4,
+      "priority": 3
+    },
+    {
+      "parcel_id": "PKG-053",
+      "destination": 29,
+      "weight": 11,
+      "value": 88,
+      "deadline_hrs": 8,
+      "priority": 1
+    },
+    {
+      "parcel_id": "PKG-054",
+      "destination": 26,
+      "weight": 9,
+      "value": 67,
+      "deadline_hrs": 4,
+      "priority": 1
+    },
+    {
+      "parcel_id": "PKG-055",
+      "destination": 4,
+      "weight": 12,
+      "value": 70,
+      "deadline_hrs": 6,
+      "priority": 2
+    },
+    {
+      "parcel_id": "PKG-056",
+      "destination": 14,
+      "weight": 9,
+      "value": 21,
+      "deadline_hrs": 24,
+      "priority": 3
+    },
+    {
+      "parcel_id": "PKG-057",
+      "destination": 21,
+      "weight": 3,
+      "value": 22,
+      "deadline_hrs": 8,
+      "priority": 3
+    },
+    {
+      "parcel_id": "PKG-058",
+      "destination": 11,
+      "weight": 3,
+      "value": 46,
+      "deadline_hrs": 4,
+      "priority": 1
+    },
+    {
+      "parcel_id": "PKG-059",
+      "destination": 18,
+      "weight": 9,
+      "value": 32,
+      "deadline_hrs": 8,
+      "priority": 1
+    },
+    {
+      "parcel_id": "PKG-060",
+      "destination": 9,
+      "weight": 9,
+      "value": 46,
+      "deadline_hrs": 2,
+      "priority": 2
+    },
+    {
+      "parcel_id": "PKG-061",
+      "destination": 26,
+      "weight": 10,
+      "value": 27,
+      "deadline_hrs": 2,
+      "priority": 3
+    },
+    {
+      "parcel_id": "PKG-062",
+      "destination": 18,
+      "weight": 2,
+      "value": 26,
+      "deadline_hrs": 4,
+      "priority": 1
+    },
+    {
+      "parcel_id": "PKG-063",
+      "destination": 14,
+      "weight": 9,
+      "value": 76,
+      "deadline_hrs": 4,
+      "priority": 2
+    },
+    {
+      "parcel_id": "PKG-064",
+      "destination": 29,
+      "weight": 2,
+      "value": 36,
+      "deadline_hrs": 8,
+      "priority": 1
+    },
+    {
+      "parcel_id": "PKG-065",
+      "destination": 13,
+      "weight": 6,
+      "value": 73,
+      "deadline_hrs": 6,
+      "priority": 2
+    },
+    {
+      "parcel_id": "PKG-066",
+      "destination": 23,
+      "weight": 10,
+      "value": 99,
+      "deadline_hrs": 24,
+      "priority": 2
+    },
+    {
+      "parcel_id": "PKG-067",
+      "destination": 5,
+      "weight": 5,
+      "value": 52,
+      "deadline_hrs": 4,
+      "priority": 1
+    },
+    {
+      "parcel_id": "PKG-068",
+      "destination": 19,
+      "weight": 10,
+      "value": 22,
+      "deadline_hrs": 24,
+      "priority": 2
+    },
+    {
+      "parcel_id": "PKG-069",
+      "destination": 2,
+      "weight": 2,
+      "value": 89,
+      "deadline_hrs": 8,
+      "priority": 3
+    },
+    {
+      "parcel_id": "PKG-070",
+      "destination": 28,
+      "weight": 10,
+      "value": 35,
+      "deadline_hrs": 2,
+      "priority": 3
+    },
+    {
+      "parcel_id": "PKG-071",
+      "destination": 3,
+      "weight": 4,
+      "value": 23,
+      "deadline_hrs": 12,
+      "priority": 1
+    },
+    {
+      "parcel_id": "PKG-072",
+      "destination": 22,
+      "weight": 5,
+      "value": 66,
+      "deadline_hrs": 2,
+      "priority": 3
+    },
+    {
+      "parcel_id": "PKG-073",
+      "destination": 8,
+      "weight": 11,
+      "value": 91,
+      "deadline_hrs": 2,
+      "priority": 3
+    },
+    {
+      "parcel_id": "PKG-074",
+      "destination": 3,
+      "weight": 8,
+      "value": 99,
+      "deadline_hrs": 12,
+      "priority": 3
+    },
+    {
+      "parcel_id": "PKG-075",
+      "destination": 17,
+      "weight": 7,
+      "value": 48,
+      "deadline_hrs": 4,
+      "priority": 3
+    },
+    {
+      "parcel_id": "PKG-076",
+      "destination": 23,
+      "weight": 7,
+      "value": 45,
+      "deadline_hrs": 6,
+      "priority": 2
+    },
+    {
+      "parcel_id": "PKG-077",
+      "destination": 5,
+      "weight": 12,
+      "value": 97,
+      "deadline_hrs": 6,
+      "priority": 2
+    },
+    {
+      "parcel_id": "PKG-078",
+      "destination": 11,
+      "weight": 3,
+      "value": 16,
+      "deadline_hrs": 8,
+      "priority": 3
+    },
+    {
+      "parcel_id": "PKG-079",
+      "destination": 19,
+      "weight": 3,
+      "value": 24,
+      "deadline_hrs": 12,
+      "priority": 1
+    },
+    {
+      "parcel_id": "PKG-080",
+      "destination": 17,
+      "weight": 6,
+      "value": 31,
+      "deadline_hrs": 6,
+      "priority": 1
+    }
+  ],
+  "name": "City-Wide Scale Network (30 Nodes, 80 Parcels, 120 kg)"
+}

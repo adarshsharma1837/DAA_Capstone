@@ -1,0 +1,242 @@
+{
+  "name": "Peak-Hour Express Surge (8 Nodes, 16 Parcels, 24 kg)",
+  "num_vertices": 8,
+  "capacity": 24,
+  "depot": 0,
+  "node_coords": {
+    "0": [
+      90,
+      190
+    ],
+    "1": [
+      235,
+      75
+    ],
+    "2": [
+      235,
+      190
+    ],
+    "3": [
+      235,
+      305
+    ],
+    "4": [
+      430,
+      95
+    ],
+    "5": [
+      430,
+      285
+    ],
+    "6": [
+      605,
+      130
+    ],
+    "7": [
+      605,
+      250
+    ]
+  },
+  "edges": [
+    [
+      0,
+      1,
+      6
+    ],
+    [
+      0,
+      2,
+      3
+    ],
+    [
+      0,
+      3,
+      5
+    ],
+    [
+      1,
+      2,
+      2
+    ],
+    [
+      2,
+      3,
+      2
+    ],
+    [
+      1,
+      4,
+      4
+    ],
+    [
+      2,
+      4,
+      5
+    ],
+    [
+      2,
+      5,
+      4
+    ],
+    [
+      3,
+      5,
+      4
+    ],
+    [
+      4,
+      5,
+      3
+    ],
+    [
+      4,
+      6,
+      4
+    ],
+    [
+      5,
+      6,
+      5
+    ],
+    [
+      5,
+      7,
+      3
+    ],
+    [
+      6,
+      7,
+      2
+    ]
+  ],
+  "parcels": [
+    {
+      "parcel_id": "EXP-401",
+      "destination": 2,
+      "weight": 3,
+      "value": 55,
+      "deadline_hrs": 1,
+      "priority": 1
+    },
+    {
+      "parcel_id": "EXP-402",
+      "destination": 4,
+      "weight": 4,
+      "value": 72,
+      "deadline_hrs": 1,
+      "priority": 1
+    },
+    {
+      "parcel_id": "EXP-403",
+      "destination": 6,
+      "weight": 5,
+      "value": 88,
+      "deadline_hrs": 2,
+      "priority": 1
+    },
+    {
+      "parcel_id": "EXP-404",
+      "destination": 7,
+      "weight": 4,
+      "value": 70,
+      "deadline_hrs": 2,
+      "priority": 1
+    },
+    {
+      "parcel_id": "EXP-405",
+      "destination": 5,
+      "weight": 5,
+      "value": 80,
+      "deadline_hrs": 2,
+      "priority": 1
+    },
+    {
+      "parcel_id": "EXP-406",
+      "destination": 1,
+      "weight": 3,
+      "value": 50,
+      "deadline_hrs": 3,
+      "priority": 1
+    },
+    {
+      "parcel_id": "EXP-407",
+      "destination": 3,
+      "weight": 4,
+      "value": 58,
+      "deadline_hrs": 3,
+      "priority": 2
+    },
+    {
+      "parcel_id": "EXP-408",
+      "destination": 6,
+      "weight": 3,
+      "value": 48,
+      "deadline_hrs": 4,
+      "priority": 2
+    },
+    {
+      "parcel_id": "EXP-409",
+      "destination": 7,
+      "weight": 2,
+      "value": 36,
+      "deadline_hrs": 4,
+      "priority": 2
+    },
+    {
+      "parcel_id": "EXP-410",
+      "destination": 4,
+      "weight": 5,
+      "value": 62,
+      "deadline_hrs": 5,
+      "priority": 2
+    },
+    {
+      "parcel_id": "EXP-411",
+      "destination": 2,
+      "weight": 4,
+      "value": 46,
+      "deadline_hrs": 6,
+      "priority": 2
+    },
+    {
+      "parcel_id": "EXP-412",
+      "destination": 5,
+      "weight": 6,
+      "value": 64,
+      "deadline_hrs": 8,
+      "priority": 3
+    },
+    {
+      "parcel_id": "EXP-413",
+      "destination": 1,
+      "weight": 5,
+      "value": 42,
+      "deadline_hrs": 10,
+      "priority": 3
+    },
+    {
+      "parcel_id": "EXP-414",
+      "destination": 3,
+      "weight": 6,
+      "value": 48,
+      "deadline_hrs": 12,
+      "priority": 3
+    },
+    {
+      "parcel_id": "EXP-415",
+      "destination": 7,
+      "weight": 7,
+      "value": 54,
+      "deadline_hrs": 16,
+      "priority": 3
+    },
+    {
+      "parcel_id": "EXP-416",
+      "destination": 6,
+      "weight": 4,
+      "value": 32,
+      "deadline_hrs": 24,
+      "priority": 3
+    }
+  ]
+}
